@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "weightmap"
-version = "0.1.0"
-description = "Learn a transparent, shallow WEIGHT-MAP from per-row driver features to a sample weight — capturing nonlinear / interaction structure no single driver catches — guarded by a held-out split, a magnitude-matched null, and the best single-driver baseline. numpy-only."
+version = "0.2.0"
+description = "Learn a transparent, shallow WEIGHT-MAP from per-row driver features to a sample weight - capturing nonlinear / interaction structure no single driver catches - guarded by a held-out split, a magnitude-matched null, and the best single-driver baseline. numpy-only."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -20,4 +20,7 @@ weightmap = "weightmap.cli:main"
 dev = ["pytest"]
 
 [tool.setuptools]
-packages = ["weightmap"]
+packages = ["weightmap", "weightmap.data"]
+
+[tool.setuptools.package-data]
+weightmap = ["data/*.json"]

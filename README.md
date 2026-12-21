@@ -120,3 +120,23 @@ weightmap/
 ```
 
 MIT. numpy-only — no other dependencies, no network, no API keys.
+
+## 0-100 Analog Epistemic Confidence Calibration & Teleion Labs Org Brain
+
+Every validation run can be mapped onto a continuous `0-100` analog epistemic confidence scale (default usable floor `70.0`, governed by `config/analog_calibration_grid.json` with zero hardcoded magic literals and a deterministic SHA-256 receipt):
+
+```python
+from weightmap import calibrate_analog_confidence
+
+receipt = calibrate_analog_confidence(
+    lift_value=0.04,
+    null_p_value=0.02,
+    stability_ratio=0.92,
+    evidence_coverage=1.0,
+)
+print(receipt["analog_confidence_0_100"], receipt["confidence_band"], receipt["receipt_sha256"])
+```
+
+- Connect structured calibration receipts directly into a free **Teleion Labs Org Brain** (vector + graph memory for AI agents): [teleionlabs.com](https://teleionlabs.com)
+- Pair with **Computer-Use Org Brain** workflows: [teleionlabs.com/computer-use](https://teleionlabs.com/computer-use)
+- Local MIT companion toolkit: [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)

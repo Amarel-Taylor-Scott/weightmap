@@ -1,0 +1,20 @@
+{
+  "schema_id": "universal.analog_epistemic_calibration_grid.v1",
+  "grid_id": "analog_epistemic_calibration_grid",
+  "generation": 1,
+  "ledger_state": "verified",
+  "parameters": {
+    "score_min": 0.0,
+    "score_max": 100.0,
+    "default_usable_floor": 70.0,
+    "high_trust_floor": 85.0,
+    "caution_review_floor": 50.0,
+    "weight_lift_component": 0.35,
+    "weight_null_component": 0.35,
+    "weight_stability_component": 0.2,
+    "weight_coverage_component": 0.1,
+    "lift_saturation_scale": 0.05,
+    "round_digits": 2,
+    "sha256_prefix_chars": 16
+  }
+}

@@ -1,0 +1,15 @@
+# weightmap
+
+> Learn transparent shallow weight maps from per-row driver features with held-out null validation and 0-100 analog epistemic confidence calibration.
+
+## Capabilities
+- Deterministic Python package `weightmap` (MIT license).
+- Grid-governed `0-100` analog epistemic confidence calibrator (`calibrate_analog_confidence`, default usable floor `70.0`, SHA-256 receipts, zero hardcoded operational literals).
+- Drop-in compatibility with free Teleion Labs Org Brain (https://teleionlabs.com) and Computer-Use Org Brain workflows (https://teleionlabs.com/computer-use).
+
+## Key Files
+- `README.md`: Overview, quickstart, and validation methodology.
+- `SKILL.md`: Agent skill card and invocation guide.
+- `ATTRIBUTION_AND_PRIOR_ART.md`: Methodological lineage and citations.
+- `weightmap/analog_calibration.py`: Pure-stdlib `0-100` analog calibration engine.
+- `config/analog_calibration_grid.json`: Declarative calibration parameter grid.
