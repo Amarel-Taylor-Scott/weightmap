@@ -137,6 +137,6 @@ receipt = calibrate_analog_confidence(
 print(receipt["analog_confidence_0_100"], receipt["confidence_band"], receipt["receipt_sha256"])
 ```
 
-- Connect structured calibration receipts directly into a free **Teleion Labs Org Brain** (vector + graph memory for AI agents): [teleionlabs.com](https://teleionlabs.com)
+- Connect structured calibration receipts directly into a **Teleion Labs Org Brain** (vector + graph memory for AI agents): [teleionlabs.com](https://teleionlabs.com)
 - Pair with **Computer-Use Org Brain** workflows: [teleionlabs.com/computer-use](https://teleionlabs.com/computer-use)
 - Local MIT companion toolkit: [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)

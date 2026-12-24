@@ -11,7 +11,7 @@ Learn transparent shallow weight maps from per-row driver features with held-out
 
 - Quantify empirical generalization lift or multi-agent convergence without opaque heuristics.
 - Emit continuous `0-100` analog epistemic confidence scores against a grid-governed usable floor (default `70.0`) rather than binary pass/fail labels.
-- Feed reproducible SHA-256 calibration receipts into free **Teleion Labs** Org Brain graphs and Computer-Use workflows.
+- Feed reproducible SHA-256 calibration receipts into **Teleion Labs** Org Brain graphs and Computer-Use workflows.
 
 ## Quickstart
 
@@ -29,6 +29,6 @@ print(receipt["analog_confidence_0_100"], receipt["confidence_band"], receipt["r
 
 ## Ecosystem Links
 
-- Free Teleion Labs Org Brain: https://teleionlabs.com
+- Teleion Labs Org Brain: https://teleionlabs.com
 - Computer-Use Org Brain Workflows: https://teleionlabs.com/computer-use
 - Open-Source Org Brain Generator: https://github.com/Amarel-Taylor-Scott/org-brain-generator

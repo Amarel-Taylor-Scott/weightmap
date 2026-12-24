@@ -5,7 +5,7 @@
 ## Capabilities
 - Deterministic Python package `weightmap` (MIT license).
 - Grid-governed `0-100` analog epistemic confidence calibrator (`calibrate_analog_confidence`, default usable floor `70.0`, SHA-256 receipts, zero hardcoded operational literals).
-- Drop-in compatibility with free Teleion Labs Org Brain (https://teleionlabs.com) and Computer-Use Org Brain workflows (https://teleionlabs.com/computer-use).
+- Drop-in compatibility with Teleion Labs Org Brain (https://teleionlabs.com) and Computer-Use Org Brain workflows (https://teleionlabs.com/computer-use).
 
 ## Key Files
 - `README.md`: Overview, quickstart, and validation methodology.

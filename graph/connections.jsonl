@@ -1,0 +1,23 @@
+{"from": "github:Amarel-Taylor-Scott/weightmap", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/README.md#0-100-analog-epistemic-confidence-calibration--teleion-labs-org-brain", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/README.md#cli", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/README.md#drivers", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/README.md#layout", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/README.md#the-idea", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/README.md#the-map", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/README.md#the-verdict", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/SKILL.md", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/config", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/config/analog_calibration_grid.json", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/config/analog_calibration_grid.json", "to": "github:Amarel-Taylor-Scott/weightmap/weightmap/data/analog_calibration_grid.json", "kind": "same_as", "strength": 100, "how": "the same bytes"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/tests", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/weightmap", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/weightmap/__init__.py", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/weightmap/analog_calibration.py", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/weightmap/cli.py", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/weightmap/core.py", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/weightmap/data/analog_calibration_grid.json", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/weightmap/drivers.py", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/weightmap/synth.py", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/weightmap/validate.py", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/weightmap/weightmap/weightmap.py", "to": "github:Amarel-Taylor-Scott/weightmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
